@@ -6,6 +6,12 @@
     "sourceChars": 2130
   },
   {
+    "route": "/articles/dogharoun-process-lessons-khorgos/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 2965
+  },
+  {
     "route": "/articles/from-khorgos/",
     "lang": "fa",
     "indexable": true,
@@ -15,7 +21,7 @@
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 2437
+    "sourceChars": 2522
   },
   {
     "route": "/articles/khorgos-export-customs/",
@@ -66,6 +72,12 @@
     "sourceChars": 2482
   },
   {
+    "route": "/en/articles/dogharoun-process-lessons-khorgos/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 3696
+  },
+  {
     "route": "/en/articles/from-khorgos/",
     "lang": "en",
     "indexable": true,
@@ -75,7 +87,7 @@
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2563
+    "sourceChars": 2637
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
@@ -162,6 +174,12 @@
     "sourceChars": 799
   },
   {
+    "route": "/zh/articles/dogharoun-process-lessons-khorgos/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 1082
+  },
+  {
     "route": "/zh/articles/from-khorgos/",
     "lang": "zh",
     "indexable": true,
@@ -171,7 +189,7 @@
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1107
+    "sourceChars": 1138
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
