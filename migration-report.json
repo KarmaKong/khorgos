@@ -21,7 +21,7 @@
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 2522
+    "sourceChars": 2592
   },
   {
     "route": "/articles/khorgos-export-customs/",
@@ -40,6 +40,12 @@
     "lang": "fa",
     "indexable": true,
     "sourceChars": 1717
+  },
+  {
+    "route": "/articles/khorgos-transit-directive-winter/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 3407
   },
   {
     "route": "/articles/loading-and-securing/",
@@ -87,7 +93,7 @@
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2637
+    "sourceChars": 2692
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
@@ -106,6 +112,12 @@
     "lang": "en",
     "indexable": true,
     "sourceChars": 1963
+  },
+  {
+    "route": "/en/articles/khorgos-transit-directive-winter/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 4437
   },
   {
     "route": "/en/articles/loading-and-securing/",
@@ -189,7 +201,7 @@
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1138
+    "sourceChars": 1164
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
@@ -208,6 +220,12 @@
     "lang": "zh",
     "indexable": true,
     "sourceChars": 686
+  },
+  {
+    "route": "/zh/articles/khorgos-transit-directive-winter/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 1244
   },
   {
     "route": "/zh/articles/loading-and-securing/",
