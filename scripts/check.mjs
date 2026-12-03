@@ -36,7 +36,7 @@ for(const {route} of report){
     }
   }
   if(!d.querySelector('h1'))errors.push(`Missing H1 ${route}`);
-  for(const script of d.querySelectorAll('script[src]'))if(script.getAttribute('src')!=='/assets/quote-form.js')errors.push(`Unexpected runtime script ${route}`);
+  for(const script of d.querySelectorAll('script[src]'))if(!['/assets/quote-form.js','/assets/posthog.js'].includes(script.getAttribute('src')))errors.push(`Unexpected runtime script ${route}`);
   for(const a of d.querySelectorAll('header .languages a')){
     const target=a.getAttribute('href'),expected=a.getAttribute('lang');
     if(parsed.has(target)&&parsed.get(target).documentElement.lang!==expected)errors.push(`Language mismatch ${route}: ${target}`);

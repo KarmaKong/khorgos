@@ -32,6 +32,7 @@ export function redesign(d,{lang,isHome,root,c,domain,route}){
  d.querySelector('.footer-top>a').innerHTML=`<img class="brand-logo" src="${base}/logo/khorgos-logo-reverse.svg" width="920" height="220" alt="KHORGOS Iran Truck">`;
  d.querySelector('link[rel="icon"]').setAttribute('href',`${base}/logo/favicon.svg`);
  d.head.append(make(d,`<meta name="theme-color" content="#1F3A5F">`));
+ d.head.append(make(d,`<script src="/assets/posthog.js"></script>`));
  if(domain){
   for(const [prop,value] of [['og:url',domain+route],['og:image',domain+base+'/hero/hero-main.webp'],['og:image:width','1400'],['og:image:height','560']])d.head.append(make(d,`<meta property="${prop}" content="${value}">`));
   d.querySelector('meta[name="twitter:card"]')?.setAttribute('content','summary_large_image');
