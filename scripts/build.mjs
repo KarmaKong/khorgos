@@ -94,6 +94,7 @@ for(const file of files){
   d.querySelectorAll('noscript').forEach(e=>{if(!e.closest('main'))e.remove();});
   if(main.querySelector('[data-quote-form]'))d.body.appendChild(node(d,'<script defer src="/assets/quote-form.js"></script>'));
   d.querySelectorAll('link[rel="canonical"],meta[name="robots"],meta[property="og:url"],meta[property="og:image"],meta[property="og:image:width"],meta[property="og:image:height"],meta[name="twitter:image"]').forEach(e=>e.remove());
+  if(domain)d.head.appendChild(node(d,`<meta property="og:image" content="${domain}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="${domain}/og.png">`));
   d.querySelectorAll('meta[property="og:site_name"]').forEach(e=>e.setAttribute('content','khorgosirantruck'));
   d.querySelectorAll('meta[name="twitter:card"]').forEach(e=>e.setAttribute('content','summary'));
   d.querySelectorAll('link[rel="alternate"]').forEach(e=>{
@@ -179,6 +180,7 @@ for(const file of files){
 for (const name of fs.readdirSync(source).filter(n => /^google[a-f0-9]+\.html$/i.test(n))) {
   fs.copyFileSync(path.join(source, name), path.join(out, name));
 }
+if(fs.existsSync(path.join(source,'og.png'))) fs.copyFileSync(path.join(source,'og.png'), path.join(out,'og.png'));
 fs.writeFileSync(path.join(out,'_headers'), '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n');
 fs.writeFileSync(path.join(out,'robots.txt'),`User-agent: *\nAllow: /\n${domain?'Sitemap: '+domain+'/sitemap.xml\n':''}`);
 if(domain)fs.writeFileSync(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+audit.filter(x=>x.indexable).map(x=>{const d=gitDate(srcForRoute(x.route));return `<url><loc>${domain+x.route}</loc>${d?`<lastmod>${d}</lastmod>`:''}</url>`;}).join('')+'</urlset>');
