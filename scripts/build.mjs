@@ -93,6 +93,7 @@ for(const file of files){
   d.querySelectorAll('script[type="application/ld+json"]').forEach(e=>e.remove());
   d.querySelectorAll('noscript').forEach(e=>{if(!e.closest('main'))e.remove();});
   if(main.querySelector('[data-quote-form]'))d.body.appendChild(node(d,'<script defer src="/assets/quote-form.js"></script>'));
+  d.body.appendChild(node(d,'<script defer src="/assets/wa-float.js"></script>'));
   d.querySelectorAll('link[rel="canonical"],meta[name="robots"],meta[property="og:url"],meta[property="og:image"],meta[property="og:image:width"],meta[property="og:image:height"],meta[name="twitter:image"]').forEach(e=>e.remove());
   if(domain)d.head.appendChild(node(d,`<meta property="og:image" content="${domain}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="${domain}/og.png">`));
   d.querySelectorAll('meta[property="og:site_name"]').forEach(e=>e.setAttribute('content','khorgosirantruck'));
