@@ -27,7 +27,7 @@
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 2771
+    "sourceChars": 2966
   },
   {
     "route": "/articles/khorgos-export-customs/",
@@ -78,6 +78,24 @@
     "sourceChars": 5396
   },
   {
+    "route": "/articles/sensitive-cargo-documents/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1533
+  },
+  {
+    "route": "/articles/service-boundaries/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1496
+  },
+  {
+    "route": "/articles/tir-on-khorgos/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1563
+  },
+  {
     "route": "/articles/turkmenistan-transit/",
     "lang": "fa",
     "indexable": true,
@@ -117,7 +135,7 @@
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2941
+    "sourceChars": 3211
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
@@ -166,6 +184,24 @@
     "lang": "en",
     "indexable": true,
     "sourceChars": 6671
+  },
+  {
+    "route": "/en/articles/sensitive-cargo-documents/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1886
+  },
+  {
+    "route": "/en/articles/service-boundaries/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1873
+  },
+  {
+    "route": "/en/articles/tir-on-khorgos/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1844
   },
   {
     "route": "/en/articles/turkmenistan-transit/",
@@ -243,7 +279,7 @@
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1244
+    "sourceChars": 1334
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
@@ -292,6 +328,24 @@
     "lang": "zh",
     "indexable": true,
     "sourceChars": 2006
+  },
+  {
+    "route": "/zh/articles/sensitive-cargo-documents/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 574
+  },
+  {
+    "route": "/zh/articles/service-boundaries/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 644
+  },
+  {
+    "route": "/zh/articles/tir-on-khorgos/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 583
   },
   {
     "route": "/zh/articles/turkmenistan-transit/",
