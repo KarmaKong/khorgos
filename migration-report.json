@@ -12,6 +12,12 @@
     "sourceChars": 2965
   },
   {
+    "route": "/articles/entry-ports/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1577
+  },
+  {
     "route": "/articles/first-shipment-checklist/",
     "lang": "fa",
     "indexable": true,
@@ -27,7 +33,7 @@
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 2966
+    "sourceChars": 3152
   },
   {
     "route": "/articles/khorgos-export-customs/",
@@ -72,6 +78,12 @@
     "sourceChars": 1690
   },
   {
+    "route": "/articles/road-vs-sea-vs-air/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1820
+  },
+  {
     "route": "/articles/sarakhs-entry-not-destination/",
     "lang": "fa",
     "indexable": true,
@@ -94,6 +106,12 @@
     "lang": "fa",
     "indexable": true,
     "sourceChars": 1563
+  },
+  {
+    "route": "/articles/tracking-on-khorgos/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1342
   },
   {
     "route": "/articles/turkmenistan-transit/",
@@ -120,6 +138,12 @@
     "sourceChars": 3696
   },
   {
+    "route": "/en/articles/entry-ports/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1931
+  },
+  {
     "route": "/en/articles/first-shipment-checklist/",
     "lang": "en",
     "indexable": true,
@@ -135,7 +159,7 @@
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 3211
+    "sourceChars": 3445
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
@@ -180,6 +204,12 @@
     "sourceChars": 2189
   },
   {
+    "route": "/en/articles/road-vs-sea-vs-air/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 2073
+  },
+  {
     "route": "/en/articles/sarakhs-entry-not-destination/",
     "lang": "en",
     "indexable": true,
@@ -202,6 +232,12 @@
     "lang": "en",
     "indexable": true,
     "sourceChars": 1844
+  },
+  {
+    "route": "/en/articles/tracking-on-khorgos/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1553
   },
   {
     "route": "/en/articles/turkmenistan-transit/",
@@ -264,6 +300,12 @@
     "sourceChars": 1082
   },
   {
+    "route": "/zh/articles/entry-ports/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 684
+  },
+  {
     "route": "/zh/articles/first-shipment-checklist/",
     "lang": "zh",
     "indexable": true,
@@ -279,7 +321,7 @@
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1334
+    "sourceChars": 1411
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
@@ -324,6 +366,12 @@
     "sourceChars": 748
   },
   {
+    "route": "/zh/articles/road-vs-sea-vs-air/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 694
+  },
+  {
     "route": "/zh/articles/sarakhs-entry-not-destination/",
     "lang": "zh",
     "indexable": true,
@@ -346,6 +394,12 @@
     "lang": "zh",
     "indexable": true,
     "sourceChars": 583
+  },
+  {
+    "route": "/zh/articles/tracking-on-khorgos/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 513
   },
   {
     "route": "/zh/articles/turkmenistan-transit/",
