@@ -33,13 +33,19 @@
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 3152
+    "sourceChars": 3307
   },
   {
     "route": "/articles/khorgos-export-customs/",
     "lang": "fa",
     "indexable": true,
     "sourceChars": 5082
+  },
+  {
+    "route": "/articles/khorgos-journey/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1343
   },
   {
     "route": "/articles/khorgos-no-kyrgyz-tax/",
@@ -60,6 +66,12 @@
     "sourceChars": 3407
   },
   {
+    "route": "/articles/khorgos-vs-wuqia/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1319
+  },
+  {
     "route": "/articles/kz-transit/",
     "lang": "fa",
     "indexable": true,
@@ -76,6 +88,12 @@
     "lang": "fa",
     "indexable": true,
     "sourceChars": 1690
+  },
+  {
+    "route": "/articles/quote-five-items/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1344
   },
   {
     "route": "/articles/road-vs-sea-vs-air/",
@@ -159,13 +177,19 @@
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 3445
+    "sourceChars": 3667
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
     "lang": "en",
     "indexable": true,
     "sourceChars": 6190
+  },
+  {
+    "route": "/en/articles/khorgos-journey/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1687
   },
   {
     "route": "/en/articles/khorgos-no-kyrgyz-tax/",
@@ -186,6 +210,12 @@
     "sourceChars": 4437
   },
   {
+    "route": "/en/articles/khorgos-vs-wuqia/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1625
+  },
+  {
     "route": "/en/articles/kz-transit/",
     "lang": "en",
     "indexable": true,
@@ -202,6 +232,12 @@
     "lang": "en",
     "indexable": true,
     "sourceChars": 2189
+  },
+  {
+    "route": "/en/articles/quote-five-items/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1709
   },
   {
     "route": "/en/articles/road-vs-sea-vs-air/",
@@ -321,13 +357,19 @@
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1411
+    "sourceChars": 1477
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
     "lang": "zh",
     "indexable": true,
     "sourceChars": 1789
+  },
+  {
+    "route": "/zh/articles/khorgos-journey/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 587
   },
   {
     "route": "/zh/articles/khorgos-no-kyrgyz-tax/",
@@ -348,6 +390,12 @@
     "sourceChars": 1244
   },
   {
+    "route": "/zh/articles/khorgos-vs-wuqia/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 583
+  },
+  {
     "route": "/zh/articles/kz-transit/",
     "lang": "zh",
     "indexable": true,
@@ -364,6 +412,12 @@
     "lang": "zh",
     "indexable": true,
     "sourceChars": 748
+  },
+  {
+    "route": "/zh/articles/quote-five-items/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 523
   },
   {
     "route": "/zh/articles/road-vs-sea-vs-air/",
