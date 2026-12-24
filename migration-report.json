@@ -105,7 +105,7 @@
     "route": "/articles/road-vs-sea-vs-air/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1820
+    "sourceChars": 2079
   },
   {
     "route": "/articles/sarakhs-after-entry/",
@@ -267,7 +267,7 @@
     "route": "/en/articles/road-vs-sea-vs-air/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2073
+    "sourceChars": 2265
   },
   {
     "route": "/en/articles/sarakhs-after-entry/",
@@ -465,7 +465,7 @@
     "route": "/zh/articles/road-vs-sea-vs-air/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 694
+    "sourceChars": 737
   },
   {
     "route": "/zh/articles/sarakhs-after-entry/",
