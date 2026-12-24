@@ -10,7 +10,7 @@ const out = path.join(root, 'dist');
 const origin = 'https://chinairantrucks.com';
 const domain = (process.env.SITE_ORIGIN || 'https://khorgosirantruck.com').replace(/\/$/, '');
 if (domain && !/^https:\/\/[a-z0-9.-]+$/i.test(domain)) throw new Error('SITE_ORIGIN must be an HTTPS origin');
-const uniqueArticleSlugs = new Set(['khorgos-vs-wuqia','quote-five-items','khorgos-journey','road-vs-sea-vs-air','tracking-on-khorgos','entry-ports','tir-on-khorgos','sensitive-cargo-documents','service-boundaries','kz-transit','mashhad-or-tehran','first-shipment-checklist','sarakhs-entry-not-destination', 'khorgos-export-customs', 'cbm-gross-weight', 'from-khorgos', 'yiwu-or-shenzhen', 'turkmenistan-transit', 'khorgos-no-kyrgyz-tax', 'khorgos-quote-check', 'loading-and-securing', 'dogharoun-process-lessons-khorgos', 'khorgos-transit-directive-winter']);
+const uniqueArticleSlugs = new Set(['packing-marks','why-no-days','sarakhs-after-entry','khorgos-vs-wuqia','quote-five-items','khorgos-journey','road-vs-sea-vs-air','tracking-on-khorgos','entry-ports','tir-on-khorgos','sensitive-cargo-documents','service-boundaries','kz-transit','mashhad-or-tehran','first-shipment-checklist','sarakhs-entry-not-destination', 'khorgos-export-customs', 'cbm-gross-weight', 'from-khorgos', 'yiwu-or-shenzhen', 'turkmenistan-transit', 'khorgos-no-kyrgyz-tax', 'khorgos-quote-check', 'loading-and-securing', 'dogharoun-process-lessons-khorgos', 'khorgos-transit-directive-winter']);
 const isIndexableRoute = route =>
   ['/', '/en/', '/zh.html', '/articles/', '/en/articles/', '/zh/articles/', '/legal/', '/en/legal/', '/zh/legal/', '/privacy/', '/en/privacy/', '/zh/privacy/'].includes(route) ||
   [...uniqueArticleSlugs].some(slug => route.endsWith(`/articles/${slug}/`));

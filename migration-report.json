@@ -33,7 +33,7 @@
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 3307
+    "sourceChars": 3485
   },
   {
     "route": "/articles/khorgos-export-customs/",
@@ -90,6 +90,12 @@
     "sourceChars": 1690
   },
   {
+    "route": "/articles/packing-marks/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1454
+  },
+  {
     "route": "/articles/quote-five-items/",
     "lang": "fa",
     "indexable": true,
@@ -100,6 +106,12 @@
     "lang": "fa",
     "indexable": true,
     "sourceChars": 1820
+  },
+  {
+    "route": "/articles/sarakhs-after-entry/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1336
   },
   {
     "route": "/articles/sarakhs-entry-not-destination/",
@@ -136,6 +148,12 @@
     "lang": "fa",
     "indexable": true,
     "sourceChars": 7334
+  },
+  {
+    "route": "/articles/why-no-days/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1209
   },
   {
     "route": "/articles/yiwu-or-shenzhen/",
@@ -177,7 +195,7 @@
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 3667
+    "sourceChars": 3865
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
@@ -234,6 +252,12 @@
     "sourceChars": 2189
   },
   {
+    "route": "/en/articles/packing-marks/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1569
+  },
+  {
     "route": "/en/articles/quote-five-items/",
     "lang": "en",
     "indexable": true,
@@ -244,6 +268,12 @@
     "lang": "en",
     "indexable": true,
     "sourceChars": 2073
+  },
+  {
+    "route": "/en/articles/sarakhs-after-entry/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1703
   },
   {
     "route": "/en/articles/sarakhs-entry-not-destination/",
@@ -280,6 +310,12 @@
     "lang": "en",
     "indexable": true,
     "sourceChars": 8889
+  },
+  {
+    "route": "/en/articles/why-no-days/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1447
   },
   {
     "route": "/en/articles/yiwu-or-shenzhen/",
@@ -357,7 +393,7 @@
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1477
+    "sourceChars": 1536
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
@@ -414,6 +450,12 @@
     "sourceChars": 748
   },
   {
+    "route": "/zh/articles/packing-marks/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 432
+  },
+  {
     "route": "/zh/articles/quote-five-items/",
     "lang": "zh",
     "indexable": true,
@@ -424,6 +466,12 @@
     "lang": "zh",
     "indexable": true,
     "sourceChars": 694
+  },
+  {
+    "route": "/zh/articles/sarakhs-after-entry/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 537
   },
   {
     "route": "/zh/articles/sarakhs-entry-not-destination/",
@@ -460,6 +508,12 @@
     "lang": "zh",
     "indexable": true,
     "sourceChars": 2611
+  },
+  {
+    "route": "/zh/articles/why-no-days/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 460
   },
   {
     "route": "/zh/articles/yiwu-or-shenzhen/",
