@@ -1,5 +1,5 @@
 import fs from 'node:fs';
-import {execSync} from 'node:child_process';
+import {gitDate} from './lastmod.mjs';
 import path from 'node:path';
 import { parseHTML } from 'linkedom';
 import { redesign } from './redesign.mjs';
@@ -60,7 +60,6 @@ function structuredData(d,{lang,route,isHome}){
   script.textContent=JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c');
   return script;
 }
-const gitDate=rel=>{try{const out=execSync(`git log -1 --format=%cs -- ${JSON.stringify(rel)}`,{cwd:root,encoding:'utf8',stdio:['ignore','pipe','ignore']}).trim();if(out)return out;}catch{}try{return fs.statSync(path.join(root,rel)).mtime.toISOString().slice(0,10);}catch{return '';}};
 const srcForRoute=route=>{let p=route==='/'?'index.html':route.replace(/^\//,'');if(p.endsWith('/'))p+='index.html';return path.join('source',p);};
 let audit=[];
 for(const file of files){

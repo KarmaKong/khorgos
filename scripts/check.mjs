@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {gitDate} from './lastmod.mjs';
 import {createHash} from 'node:crypto';
 import path from 'node:path';
 import {parseHTML} from 'linkedom';
@@ -140,6 +141,11 @@ const llms=fs.readFileSync(path.join(out,'llms.txt'),'utf8');
 for(const {route,indexable} of report){
   const loc=`${process.env.SITE_ORIGIN||'https://khorgosirantruck.com'}${route}`;
   assert.equal(sitemap.includes(`<loc>${loc}</loc>`),indexable,`Sitemap boundary: ${route}`);
+  if(indexable){
+    const date=gitDate(path.join(root,'source',route,route.endsWith('/')?'index.html':''));
+    const lastmod=date ? `<lastmod>${date}</lastmod>` : '';
+    assert.ok(sitemap.includes(`<url><loc>${loc}</loc>${lastmod}</url>`),`Sitemap lastmod: ${route}`);
+  }
   assert.equal(llms.includes(loc),indexable,`llms.txt boundary: ${route}`);
 }
 assert.equal(parseHTML(fs.readFileSync(path.join(out,'404.html'),'utf8')).document.querySelector('meta[name=robots]')?.getAttribute('content'),'noindex');
