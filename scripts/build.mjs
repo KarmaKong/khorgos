@@ -44,7 +44,6 @@ function structuredData(d,{lang,route,isHome}){
     {'@type':'WebSite',...site,name:'KHORGOS Iran Truck',alternateName:'khorgosirantruck',url:domain+'/',inLanguage:['fa','en','zh-Hans'],publisher:org}
   ];
   const page={'@type':faq.length?'FAQPage':isIndex?'CollectionPage':'WebPage','@id':url+'#webpage',url,name:isHome?d.title:name,description,inLanguage,isPartOf:site};
-  if(isIndex)delete page.description; // Legacy index meta still describes the full main-site guide list, not the trimmed Khorgos journal.
   if(isHome)page.about=org;
   if(faq.length)page.mainEntity=faq;
   if(isIndex)page.mainEntity={'@type':'ItemList',itemListElement:[...main.querySelectorAll('.waybill .way-row')].map((a,i)=>({'@type':'ListItem',position:i+1,url:domain+a.getAttribute('href'),name:text(a.querySelector('.ttl'))}))};
@@ -62,6 +61,7 @@ function structuredData(d,{lang,route,isHome}){
 }
 const srcForRoute=route=>{let p=route==='/'?'index.html':route.replace(/^\//,'');if(p.endsWith('/'))p+='index.html';return path.join('source',p);};
 let audit=[];
+const pageTitles=new Map();
 for(const file of files){
   const rel=path.relative(source,file), route=routeOf(rel), url=origin+route;
   const indexable=isIndexableRoute(route);
@@ -94,7 +94,6 @@ for(const file of files){
   if(main.querySelector('[data-quote-form]'))d.body.appendChild(node(d,'<script defer src="/assets/quote-form.js"></script>'));
   d.body.appendChild(node(d,'<script defer src="/assets/wa-float.js"></script>'));
   d.querySelectorAll('link[rel="canonical"],meta[name="robots"],meta[property="og:url"],meta[property="og:image"],meta[property="og:image:width"],meta[property="og:image:height"],meta[name="twitter:image"]').forEach(e=>e.remove());
-  if(domain)d.head.appendChild(node(d,`<meta property="og:image" content="${domain}/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="${domain}/og.png">`));
   d.querySelectorAll('meta[property="og:site_name"]').forEach(e=>e.setAttribute('content','khorgosirantruck'));
   d.querySelectorAll('meta[name="twitter:card"]').forEach(e=>e.setAttribute('content','summary'));
   d.querySelectorAll('link[rel="alternate"]').forEach(e=>{
@@ -152,11 +151,6 @@ for(const file of files){
   }
   // Replace legacy brand labels in the retained business copy.
   const replaceText=n=>{for(const child of [...n.childNodes]){if(child.nodeType===3)child.textContent=child.textContent.replace(/(?<![@\w])chinairantrucks(?:\.com)?(?![\w])/g,'khorgosirantruck');else replaceText(child);}};replaceText(main);
-  if(route.endsWith('/privacy/'))for(const p of main.querySelectorAll('p'))if(p.textContent.includes('GoatCounter'))p.textContent={
-    zh:'本网站当前未启用 GoatCounter 或其他访客统计脚本。联系按钮会打开相应的第三方服务，其数据处理方式以该服务的隐私政策为准。',
-    en:'This website currently does not enable GoatCounter or other visitor analytics scripts. Contact links open third-party services, whose own privacy policies govern their data processing.',
-    fa:'در حال حاضر GoatCounter یا اسکریپت دیگری برای آمار بازدیدکنندگان در این وب‌سایت فعال نیست. پیوندهای تماس، خدمات شخص ثالث را باز می‌کنند و پردازش داده در آن‌ها تابع سیاست حریم خصوصی همان خدمات است.'
-  }[lang];
   for(const table of main.querySelectorAll('table'))if(!table.parentElement.classList.contains('compare-scroll')){const wrap=d.createElement('div');wrap.className='compare-scroll';table.replaceWith(wrap);wrap.append(table);}
   for(const img of main.querySelectorAll('img')){if(!img.hasAttribute('loading')&&!img.hasAttribute('fetchpriority'))img.loading='lazy';}
   redesign(d,{lang,isHome,root,c,domain,route});
@@ -170,6 +164,11 @@ for(const file of files){
     if(titleEl&&title!==rawTitle)titleEl.textContent=title;
     const desc=(d.querySelector('meta[name="description"]')?.getAttribute('content')||'').trim();
     const setMeta=(attr,key,value)=>{let el=d.querySelector(`meta[${attr}="${key}"]`);if(!el){el=d.createElement('meta');el.setAttribute(attr,key);d.head.appendChild(el);}el.setAttribute('content',value);};
+    pageTitles.set(route,title.replace(/ *\| khorgosirantruck$/,''));
+    setMeta('property','og:image',domain+'/og.png');
+    setMeta('property','og:image:width','1200');
+    setMeta('property','og:image:height','630');
+    setMeta('name','twitter:image',domain+'/og.png');
     setMeta('property','og:title',title);setMeta('name','twitter:title',title);
     setMeta('property','og:description',desc);setMeta('name','twitter:description',desc);
   }
@@ -184,8 +183,16 @@ if(fs.existsSync(path.join(source,'og.png'))) fs.copyFileSync(path.join(source,'
 fs.writeFileSync(path.join(out,'_headers'), '/*\n  X-Content-Type-Options: nosniff\n  Referrer-Policy: strict-origin-when-cross-origin\n');
 fs.writeFileSync(path.join(out,'robots.txt'),`User-agent: *\nAllow: /\n${domain?'Sitemap: '+domain+'/sitemap.xml\n':''}`);
 if(domain)fs.writeFileSync(path.join(out,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+audit.filter(x=>x.indexable).map(x=>{const d=gitDate(srcForRoute(x.route));return `<url><loc>${domain+x.route}</loc>${d?`<lastmod>${d}</lastmod>`:''}</url>`;}).join('')+'</urlset>');
-const llms=audit.filter(x=>x.indexable).map(x=>domain+x.route);
-fs.writeFileSync(path.join(out,'llms.txt'),['# khorgosirantruck.com','','Indexable pages on the Khorgos China–Iran TIR corridor site. Duplicate main-site guides are noindex and omitted.','',...llms,''].join('\n'));
+const llms=['# Khorgos Iran Truck','','> China–Iran TIR road freight via Khorgos, Kazakhstan, Uzbekistan and Turkmenistan. Delivery to Iranian destination customs; rates and schedules by enquiry.'];
+for(const [lang,label] of [['fa','فارسی'],['en','English'],['zh','简体中文']]){
+  llms.push('',`## ${label}`,'');
+  const pages=audit.filter(x=>x.indexable && x.lang===lang);
+  const priority=({route})=>route===config[lang].home?0:route===config[lang].articles?1:2;
+  for(const {route} of pages.sort((a,b)=>priority(a)-priority(b))){
+    llms.push(`- [${pageTitles.get(route)}](${domain+route})`);
+  }
+}
+fs.writeFileSync(path.join(out,'llms.txt'),llms.join('\n')+'\n');
 fs.writeFileSync(path.join(out,'404.html'),`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Page not found | khorgosirantruck</title><link rel="stylesheet" href="/assets/site.css"><main class="error-page"><p class="eyebrow">KHORGOSIRANTRUCK / 404</p><h1>This road ends here.</h1><p>The page could not be found.</p><a class="btn" href="/">فارسی</a> <a class="btn" href="/en/">English</a> <a class="btn" href="/zh.html">中文</a></main></html>`);
 fs.writeFileSync(path.join(root,'migration-report.json'),JSON.stringify(audit,null,2));
 console.log(`Built ${audit.length} pages in dist/. Domain: ${domain||'not yet supplied; canonical/sitemap omitted'}`);
