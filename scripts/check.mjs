@@ -19,7 +19,6 @@ for(const {route} of report){
   if(/sales@chinairantrucks\.com|13237401856|Aliboby88/.test(d.toString()))errors.push(`Old contact remains: ${route}`);
   const text=clean(d.querySelector('main').textContent);
   for(const e of original.querySelectorAll('main p,main h1,main h2,main h3,main li,main td,main th,main caption,main figcaption,main label,main legend,main option,main summary,main .fig,main .stat-label,main .ttl')){
-    if(route.endsWith('/privacy/')&&e.textContent.includes('GoatCounter'))continue;
     if(['/', '/en/', '/zh.html'].includes(route)&&e.closest('.home-hero,.cargo-stats,.badges-sec,#lanes,#route,#compare,#faq'))continue;
     const row=e.closest('.way-row');
     if(route.endsWith('/articles/')&&row&&![row,...row.querySelectorAll('a[href]')].filter(a=>a.matches('a[href]')).some(a=>/\/articles\/(cbm-gross-weight|yiwu-or-shenzhen|turkmenistan-transit)\//.test(new URL(a.getAttribute('href'),'https://x'+route).pathname)))continue;
@@ -67,9 +66,11 @@ const mail=new URL(context.location.href);
 assert.equal(mail.protocol,'mailto:');assert.equal(mail.pathname,'sales@khorgosirantruck.com');
 assert.ok(mail.searchParams.get('body').includes('中文 & فارسی'));
 assert.ok(mail.searchParams.get('body').includes('Gross weight kg: 1000'));
+fields.delete('hs');context.location.href='';submit({preventDefault(){}});
+assert.ok(new URL(context.location.href).searchParams.get('body').includes('HS code: (not given)'));
 fields.delete('kg');context.location.href='';submit({preventDefault(){}});
 assert.equal(invalid,1);assert.equal(context.location.href,'');
-console.log(`PASS: ${report.length} content pages + Chinese alias; ${blocks} source content blocks retained (3 analytics notices adapted); ${links} local links/assets/anchors checked; all language destinations valid.`);
+console.log(`PASS: ${report.length} content pages + Chinese alias; ${blocks} source content blocks retained; ${links} local links/assets/anchors checked; all language destinations valid.`);
 console.log('PASS: quote mailto encoding, updated recipient and required-field guard; no old contacts in generated pages. No email sent.');
 // Redesign contracts: locales, contact data, SEO, asset provenance and accessible forms.
 for(const [route,d] of parsed){
@@ -77,19 +78,45 @@ for(const [route,d] of parsed){
  const ids=[...d.querySelectorAll('[id]')].map(e=>e.id);
  assert.equal(new Set(ids).size,ids.length,`Unique IDs: ${route}`);
  const entry=report.find(page=>page.route===route);
+ assert.equal(d.querySelectorAll('script[src="/assets/posthog.js"]').length,1,`Analytics: ${route}`);
+ if(route.endsWith('/privacy/')){
+  const policy=d.querySelector('main').textContent;
+  for(const term of [/PostHog/,/us\.i\.posthog\.com/,/cookies?|کوکی/i])assert.match(policy,term,route);
+  assert.doesNotMatch(policy,/GoatCounter|欧盟|اتحادیهٔ اروپا|in the EU/);
+ }
+ assert.equal(d.querySelectorAll('link[rel=canonical]').length,1,route);
  const canonical=d.querySelector('link[rel=canonical]')?.getAttribute('href');
  if(entry.indexable){
+  const suffix=route==='/zh.html'?'/':route.replace(/^\/(en|zh)\//,'/');
+  const targets={fa:suffix,en:'/en'+suffix,'zh-Hans':suffix==='/'?'/zh.html':'/zh'+suffix,'x-default':suffix};
+  assert.equal(d.querySelectorAll('link[hreflang]').length,4,route);
+  for(const [lang,target] of Object.entries(targets)){
+   const alternate=d.querySelector(`link[rel="alternate"][hreflang="${lang}"]`);
+   assert.equal(alternate?.getAttribute('href'),parsed.get(target)?.querySelector('link[rel=canonical]')?.getAttribute('href'),`${lang} alternate: ${route}`);
+  }
   assert.equal(canonical,(process.env.SITE_ORIGIN||'https://khorgosirantruck.com')+route,`Self-canonical: ${route}`);
   assert.equal(d.querySelector('meta[name=robots]'),null,`Indexable robots: ${route}`);
  }else{
   assert.equal(canonical,'https://chinairantrucks.com'+route,`Main-site canonical: ${route}`);
   assert.equal(d.querySelector('meta[name=robots]')?.getAttribute('content'),'noindex,follow',`Duplicate robots: ${route}`);
  }
- assert.ok(d.querySelector('meta[property="og:image"]'),`Open Graph image: ${route}`);
+ assert.equal(d.querySelectorAll('meta[property="og:image"]').length,1,route);
+ assert.equal(d.querySelector('meta[name="twitter:image"]')?.getAttribute("content"),d.querySelector('meta[property="og:image"]').getAttribute("content"),route);
  assert.ok(d.querySelector('header img[src$="khorgos-logo-horizontal.svg"]'));
  for(const a of d.querySelectorAll('a[href^="https://wa.me/"]'))assert.equal(a.getAttribute('href').split('?')[0],'https://wa.me/8615876207182');
  for(const el of d.querySelectorAll('input:not([type=hidden]),select,textarea'))assert.ok(el.closest('label')||d.querySelector(`label[for="${el.id}"]`),`Form label: ${route}/${el.id}`);
  if(d.body.classList.contains('home')){
+  assert.ok(d.querySelector('input[name=hs]:not([required])'),route);
+  const hubs=[...d.querySelectorAll('select[name=hub] option')].slice(1);
+  assert.equal(hubs.length,5);
+  const prefix=entry.lang==='fa'?'':'/'+entry.lang;
+  for(const hub of hubs){
+   assert.ok(d.querySelector('#quote li').textContent.toLowerCase().includes(hub.textContent.toLowerCase()),route);
+   for(const slug of ['quote-five-items','first-shipment-checklist','cbm-gross-weight','dogharoun-process-lessons-khorgos','khorgos-transit-directive-winter']){
+    const guide=parsed.get(`${prefix}/articles/${slug}/`);
+    assert.ok(guide.querySelector('main').textContent.toLowerCase().includes(hub.textContent.toLowerCase()),`${slug}: ${hub.textContent}`);
+   }
+  }
   assert.equal(d.querySelectorAll('.service-card').length,3);
   assert.equal(d.querySelectorAll('form[data-quote-form]').length,1);
   assert.equal(d.querySelector('form').getAttribute('action'),'mailto:sales@khorgosirantruck.com');
@@ -111,6 +138,7 @@ for(const [route,d] of parsed){
  const page=graph.find(x=>x['@id']===url+'#webpage');
  assert.ok(page&&page.url===d.querySelector('link[rel=canonical]').getAttribute('href'),`WebPage matches canonical: ${route}`);
  assert.equal(page.inLanguage,d.documentElement.lang,`JSON-LD language: ${route}`);
+ assert.equal(page.description,d.querySelector('meta[name="description"]').getAttribute('content'),route);
  const faq=[...d.querySelectorAll('main .faq details')].map(e=>{const a=e.cloneNode(true);a.querySelector('summary').remove();return [visible(e.querySelector('summary')),visible(a)];});
  assert.equal(page['@type'],faq.length?'FAQPage':route.endsWith('/articles/')?'CollectionPage':'WebPage',`Page type: ${route}`);
  assert.deepEqual((page.mainEntity?.length?page.mainEntity:[]).map(q=>[q.name,q.acceptedAnswer.text]),faq,`FAQ mirrors visible Q&A: ${route}`);
@@ -138,6 +166,10 @@ assert.equal(ldPages,report.filter(p=>p.indexable).length);
 console.log(`PASS: JSON-LD parsed on ${ldPages} indexable pages (Organization/WebSite/page types, FAQ, breadcrumbs, articles mirror visible content); none on ${report.length-ldPages} noindex duplicates.`);
 const sitemap=fs.readFileSync(path.join(out,'sitemap.xml'),'utf8');
 const llms=fs.readFileSync(path.join(out,'llms.txt'),'utf8');
+assert.equal(fs.readFileSync(path.join(out,'robots.txt'),'utf8'),`User-agent: *\nAllow: /\nSitemap: ${site}/sitemap.xml\n`);
+const expected=report.filter(p=>p.indexable).map(p=>site+p.route).sort();
+assert.deepEqual([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]).sort(),expected);
+assert.deepEqual([...llms.matchAll(/^- \[.+\]\((https:\/\/[^)]+)\)$/gm)].map(m=>m[1]).sort(),expected);
 for(const {route,indexable} of report){
   const loc=`${process.env.SITE_ORIGIN||'https://khorgosirantruck.com'}${route}`;
   assert.equal(sitemap.includes(`<loc>${loc}</loc>`),indexable,`Sitemap boundary: ${route}`);
@@ -146,7 +178,6 @@ for(const {route,indexable} of report){
     const lastmod=date ? `<lastmod>${date}</lastmod>` : '';
     assert.ok(sitemap.includes(`<url><loc>${loc}</loc>${lastmod}</url>`),`Sitemap lastmod: ${route}`);
   }
-  assert.equal(llms.includes(loc),indexable,`llms.txt boundary: ${route}`);
 }
 assert.equal(parseHTML(fs.readFileSync(path.join(out,'404.html'),'utf8')).document.querySelector('meta[name=robots]')?.getAttribute('content'),'noindex');
 const walkFiles=dir=>fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walkFiles(path.join(dir,e.name)):[path.join(dir,e.name)]);
