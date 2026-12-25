@@ -166,6 +166,19 @@ assert.equal(ldPages,report.filter(p=>p.indexable).length);
 console.log(`PASS: JSON-LD parsed on ${ldPages} indexable pages (Organization/WebSite/page types, FAQ, breadcrumbs, articles mirror visible content); none on ${report.length-ldPages} noindex duplicates.`);
 const sitemap=fs.readFileSync(path.join(out,'sitemap.xml'),'utf8');
 const llms=fs.readFileSync(path.join(out,'llms.txt'),'utf8');
+for(const base of ['/articles/','/en/articles/','/zh/articles/']){
+ for(const slug of ['xinjiang-ports','wuqia-irkeshtam']){
+  const route=base+slug+'/';
+  assert.ok(!fs.existsSync(fileFor(route))&&!sitemap.includes(route)&&!llms.includes(route),`Retired route: ${route}`);
+ }
+ for(const [source,target] of [['khorgos-vs-wuqia','from-khorgos'],['from-khorgos','khorgos-vs-wuqia']]){
+  const route=base+source+'/';
+  for(const slug of [target,'quote-five-items']){
+   const href=base+slug+'/';
+   assert.ok(parsed.get(route).querySelector(`main p:not(.post-links) a[href="${href}"]`),`Missing contextual link: ${route} to ${href}`);
+  }
+ }
+}
 for(const route of ['/','/articles/quote-five-items/','/articles/from-khorgos/']){
  const d=parsed.get(route);
  assert.match(d.title,/هزینه حمل/,route);
