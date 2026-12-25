@@ -166,6 +166,14 @@ assert.equal(ldPages,report.filter(p=>p.indexable).length);
 console.log(`PASS: JSON-LD parsed on ${ldPages} indexable pages (Organization/WebSite/page types, FAQ, breadcrumbs, articles mirror visible content); none on ${report.length-ldPages} noindex duplicates.`);
 const sitemap=fs.readFileSync(path.join(out,'sitemap.xml'),'utf8');
 const llms=fs.readFileSync(path.join(out,'llms.txt'),'utf8');
+for(const route of ['/','/articles/quote-five-items/','/articles/from-khorgos/']){
+ const d=parsed.get(route);
+ assert.match(d.title,/هزینه حمل/,route);
+ assert.match(d.querySelector('meta[name=description]').getAttribute('content'),/خورگوس/,route);
+ assert.match(d.querySelector('main h1').textContent,/هزینه حمل/,route);
+ assert.ok(d.querySelector(route==='/'?'.hero-intro':'h1 + .post-lead'),route);
+ assert.match(d.querySelector('main .faq summary').textContent,/هزینه حمل/,route);
+}
 assert.equal(fs.readFileSync(path.join(out,'robots.txt'),'utf8'),`User-agent: *\nAllow: /\nSitemap: ${site}/sitemap.xml\n`);
 const expected=report.filter(p=>p.indexable).map(p=>site+p.route).sort();
 assert.deepEqual([...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]).sort(),expected);

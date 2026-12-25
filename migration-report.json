@@ -27,7 +27,7 @@
     "route": "/articles/from-khorgos/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1745
+    "sourceChars": 1927
   },
   {
     "route": "/articles/",
@@ -99,7 +99,7 @@
     "route": "/articles/quote-five-items/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1413
+    "sourceChars": 1592
   },
   {
     "route": "/articles/road-vs-sea-vs-air/",
