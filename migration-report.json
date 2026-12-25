@@ -33,7 +33,7 @@
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 3485
+    "sourceChars": 1783
   },
   {
     "route": "/articles/khorgos-export-customs/",
@@ -195,7 +195,7 @@
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 3865
+    "sourceChars": 2156
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
@@ -393,7 +393,7 @@
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1536
+    "sourceChars": 735
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
