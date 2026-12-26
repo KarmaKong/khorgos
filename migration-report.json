@@ -9,7 +9,7 @@
     "route": "/articles/dogharoun-process-lessons-khorgos/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 3031
+    "sourceChars": 2988
   },
   {
     "route": "/articles/entry-ports/",
@@ -63,7 +63,7 @@
     "route": "/articles/khorgos-transit-directive-winter/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 3473
+    "sourceChars": 3442
   },
   {
     "route": "/articles/khorgos-vs-wuqia/",
@@ -171,7 +171,7 @@
     "route": "/en/articles/dogharoun-process-lessons-khorgos/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 3773
+    "sourceChars": 3711
   },
   {
     "route": "/en/articles/entry-ports/",
@@ -225,7 +225,7 @@
     "route": "/en/articles/khorgos-transit-directive-winter/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 4514
+    "sourceChars": 4481
   },
   {
     "route": "/en/articles/khorgos-vs-wuqia/",
