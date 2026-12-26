@@ -27,13 +27,13 @@
     "route": "/articles/from-khorgos/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1927
+    "sourceChars": 2111
   },
   {
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1783
+    "sourceChars": 1797
   },
   {
     "route": "/articles/khorgos-export-customs/",
@@ -69,7 +69,7 @@
     "route": "/articles/khorgos-vs-wuqia/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1319
+    "sourceChars": 1935
   },
   {
     "route": "/articles/kz-transit/",
@@ -189,13 +189,13 @@
     "route": "/en/articles/from-khorgos/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 1825
+    "sourceChars": 2032
   },
   {
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2156
+    "sourceChars": 2153
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
@@ -231,7 +231,7 @@
     "route": "/en/articles/khorgos-vs-wuqia/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 1625
+    "sourceChars": 2123
   },
   {
     "route": "/en/articles/kz-transit/",
@@ -387,13 +387,13 @@
     "route": "/zh/articles/from-khorgos/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 683
+    "sourceChars": 757
   },
   {
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 735
+    "sourceChars": 739
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
@@ -429,7 +429,7 @@
     "route": "/zh/articles/khorgos-vs-wuqia/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 583
+    "sourceChars": 784
   },
   {
     "route": "/zh/articles/kz-transit/",
