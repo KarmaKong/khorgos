@@ -3,13 +3,13 @@
     "route": "/articles/cbm-gross-weight/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 2130
+    "sourceChars": 2247
   },
   {
     "route": "/articles/dogharoun-process-lessons-khorgos/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 2922
+    "sourceChars": 3031
   },
   {
     "route": "/articles/entry-ports/",
@@ -21,25 +21,25 @@
     "route": "/articles/first-shipment-checklist/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1792
+    "sourceChars": 1822
   },
   {
     "route": "/articles/from-khorgos/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1745
+    "sourceChars": 1927
   },
   {
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 3307
+    "sourceChars": 1783
   },
   {
     "route": "/articles/khorgos-export-customs/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 5082
+    "sourceChars": 5111
   },
   {
     "route": "/articles/khorgos-journey/",
@@ -51,7 +51,7 @@
     "route": "/articles/khorgos-no-kyrgyz-tax/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1495
+    "sourceChars": 1506
   },
   {
     "route": "/articles/khorgos-quote-check/",
@@ -63,7 +63,7 @@
     "route": "/articles/khorgos-transit-directive-winter/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 3376
+    "sourceChars": 3473
   },
   {
     "route": "/articles/khorgos-vs-wuqia/",
@@ -81,7 +81,7 @@
     "route": "/articles/loading-and-securing/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 6051
+    "sourceChars": 6055
   },
   {
     "route": "/articles/mashhad-or-tehran/",
@@ -90,28 +90,40 @@
     "sourceChars": 1690
   },
   {
+    "route": "/articles/packing-marks/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1461
+  },
+  {
     "route": "/articles/quote-five-items/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1344
+    "sourceChars": 1592
   },
   {
     "route": "/articles/road-vs-sea-vs-air/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1820
+    "sourceChars": 2079
+  },
+  {
+    "route": "/articles/sarakhs-after-entry/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1336
   },
   {
     "route": "/articles/sarakhs-entry-not-destination/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 5396
+    "sourceChars": 5403
   },
   {
     "route": "/articles/sensitive-cargo-documents/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1533
+    "sourceChars": 1540
   },
   {
     "route": "/articles/service-boundaries/",
@@ -135,25 +147,31 @@
     "route": "/articles/turkmenistan-transit/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 7334
+    "sourceChars": 7356
+  },
+  {
+    "route": "/articles/why-no-days/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1209
   },
   {
     "route": "/articles/yiwu-or-shenzhen/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 3241
+    "sourceChars": 3254
   },
   {
     "route": "/en/articles/cbm-gross-weight/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2482
+    "sourceChars": 2576
   },
   {
     "route": "/en/articles/dogharoun-process-lessons-khorgos/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 3634
+    "sourceChars": 3773
   },
   {
     "route": "/en/articles/entry-ports/",
@@ -165,7 +183,7 @@
     "route": "/en/articles/first-shipment-checklist/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2234
+    "sourceChars": 2255
   },
   {
     "route": "/en/articles/from-khorgos/",
@@ -177,13 +195,13 @@
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 3667
+    "sourceChars": 2156
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 6190
+    "sourceChars": 6160
   },
   {
     "route": "/en/articles/khorgos-journey/",
@@ -195,7 +213,7 @@
     "route": "/en/articles/khorgos-no-kyrgyz-tax/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 1682
+    "sourceChars": 1699
   },
   {
     "route": "/en/articles/khorgos-quote-check/",
@@ -207,7 +225,7 @@
     "route": "/en/articles/khorgos-transit-directive-winter/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 4404
+    "sourceChars": 4514
   },
   {
     "route": "/en/articles/khorgos-vs-wuqia/",
@@ -225,7 +243,7 @@
     "route": "/en/articles/loading-and-securing/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 7035
+    "sourceChars": 7041
   },
   {
     "route": "/en/articles/mashhad-or-tehran/",
@@ -234,28 +252,40 @@
     "sourceChars": 2189
   },
   {
+    "route": "/en/articles/packing-marks/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1571
+  },
+  {
     "route": "/en/articles/quote-five-items/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 1709
+    "sourceChars": 1749
   },
   {
     "route": "/en/articles/road-vs-sea-vs-air/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2073
+    "sourceChars": 2265
+  },
+  {
+    "route": "/en/articles/sarakhs-after-entry/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1703
   },
   {
     "route": "/en/articles/sarakhs-entry-not-destination/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 6671
+    "sourceChars": 6677
   },
   {
     "route": "/en/articles/sensitive-cargo-documents/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 1886
+    "sourceChars": 1888
   },
   {
     "route": "/en/articles/service-boundaries/",
@@ -279,19 +309,25 @@
     "route": "/en/articles/turkmenistan-transit/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 8889
+    "sourceChars": 8917
+  },
+  {
+    "route": "/en/articles/why-no-days/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1447
   },
   {
     "route": "/en/articles/yiwu-or-shenzhen/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 3608
+    "sourceChars": 3611
   },
   {
     "route": "/en/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 8394
+    "sourceChars": 8488
   },
   {
     "route": "/en/legal/",
@@ -303,13 +339,13 @@
     "route": "/en/privacy/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2131
+    "sourceChars": 2182
   },
   {
     "route": "/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 7279
+    "sourceChars": 7373
   },
   {
     "route": "/legal/",
@@ -321,19 +357,19 @@
     "route": "/privacy/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 2043
+    "sourceChars": 2138
   },
   {
     "route": "/zh/articles/cbm-gross-weight/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 799
+    "sourceChars": 840
   },
   {
     "route": "/zh/articles/dogharoun-process-lessons-khorgos/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1082
+    "sourceChars": 1106
   },
   {
     "route": "/zh/articles/entry-ports/",
@@ -345,7 +381,7 @@
     "route": "/zh/articles/first-shipment-checklist/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 701
+    "sourceChars": 707
   },
   {
     "route": "/zh/articles/from-khorgos/",
@@ -357,13 +393,13 @@
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1477
+    "sourceChars": 735
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1789
+    "sourceChars": 1788
   },
   {
     "route": "/zh/articles/khorgos-journey/",
@@ -375,7 +411,7 @@
     "route": "/zh/articles/khorgos-no-kyrgyz-tax/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 642
+    "sourceChars": 646
   },
   {
     "route": "/zh/articles/khorgos-quote-check/",
@@ -387,7 +423,7 @@
     "route": "/zh/articles/khorgos-transit-directive-winter/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1244
+    "sourceChars": 1268
   },
   {
     "route": "/zh/articles/khorgos-vs-wuqia/",
@@ -405,7 +441,7 @@
     "route": "/zh/articles/loading-and-securing/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 2080
+    "sourceChars": 2082
   },
   {
     "route": "/zh/articles/mashhad-or-tehran/",
@@ -414,28 +450,40 @@
     "sourceChars": 748
   },
   {
+    "route": "/zh/articles/packing-marks/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 433
+  },
+  {
     "route": "/zh/articles/quote-five-items/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 523
+    "sourceChars": 536
   },
   {
     "route": "/zh/articles/road-vs-sea-vs-air/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 694
+    "sourceChars": 737
+  },
+  {
+    "route": "/zh/articles/sarakhs-after-entry/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 537
   },
   {
     "route": "/zh/articles/sarakhs-entry-not-destination/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 2006
+    "sourceChars": 2008
   },
   {
     "route": "/zh/articles/sensitive-cargo-documents/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 574
+    "sourceChars": 575
   },
   {
     "route": "/zh/articles/service-boundaries/",
@@ -459,13 +507,19 @@
     "route": "/zh/articles/turkmenistan-transit/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 2611
+    "sourceChars": 2625
+  },
+  {
+    "route": "/zh/articles/why-no-days/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 460
   },
   {
     "route": "/zh/articles/yiwu-or-shenzhen/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 1066
+    "sourceChars": 1073
   },
   {
     "route": "/zh/legal/",
@@ -477,12 +531,12 @@
     "route": "/zh/privacy/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 797
+    "sourceChars": 838
   },
   {
     "route": "/zh.html",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 3173
+    "sourceChars": 3189
   }
 ]
