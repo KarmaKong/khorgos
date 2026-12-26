@@ -33,7 +33,13 @@
     "route": "/articles/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1797
+    "sourceChars": 1895
+  },
+  {
+    "route": "/articles/khorgos-cost-per-unit/",
+    "lang": "fa",
+    "indexable": true,
+    "sourceChars": 1580
   },
   {
     "route": "/articles/khorgos-export-customs/",
@@ -57,7 +63,7 @@
     "route": "/articles/khorgos-quote-check/",
     "lang": "fa",
     "indexable": true,
-    "sourceChars": 1717
+    "sourceChars": 1781
   },
   {
     "route": "/articles/khorgos-transit-directive-winter/",
@@ -195,7 +201,13 @@
     "route": "/en/articles/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 2153
+    "sourceChars": 2230
+  },
+  {
+    "route": "/en/articles/khorgos-cost-per-unit/",
+    "lang": "en",
+    "indexable": true,
+    "sourceChars": 1565
   },
   {
     "route": "/en/articles/khorgos-export-customs/",
@@ -219,7 +231,7 @@
     "route": "/en/articles/khorgos-quote-check/",
     "lang": "en",
     "indexable": true,
-    "sourceChars": 1963
+    "sourceChars": 2035
   },
   {
     "route": "/en/articles/khorgos-transit-directive-winter/",
@@ -393,7 +405,13 @@
     "route": "/zh/articles/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 739
+    "sourceChars": 770
+  },
+  {
+    "route": "/zh/articles/khorgos-cost-per-unit/",
+    "lang": "zh",
+    "indexable": true,
+    "sourceChars": 600
   },
   {
     "route": "/zh/articles/khorgos-export-customs/",
@@ -417,7 +435,7 @@
     "route": "/zh/articles/khorgos-quote-check/",
     "lang": "zh",
     "indexable": true,
-    "sourceChars": 686
+    "sourceChars": 703
   },
   {
     "route": "/zh/articles/khorgos-transit-directive-winter/",
